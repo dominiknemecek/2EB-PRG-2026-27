@@ -9,7 +9,7 @@ s kódem, na kterou se v tabulce odkazuje sloupec **Složka**.
 | Vstup a výpočty | [02-zaklady-programovani-c](02-zaklady-programovani-c) | Načítání vstupu (scanf), jednoduchá kalkulačka, výpočet průměru, zdvojnásobení čísla |
 | Podmínky a větvení programu | [03-zaklady-programovani-c](03-zaklady-programovani-c) | Procvičení podmínek: if/else, else if, sudé/liché, logické operátory, ternární operátor, switch, kalkulačka |
 | Cykly | [04-zaklady-programovani-c](04-zaklady-programovani-c) | for, while, do-while, vnořené cykly, obrazce, kalkulačka v cyklu |
-| | | |
+| Cykly a podmínky: hra | [05-zaklady-programovani-c](05-zaklady-programovani-c) | Hádej číslo: zadání, řešení a bonusová verze s rand() |
 | | | |
 | | | |
 | | | |
