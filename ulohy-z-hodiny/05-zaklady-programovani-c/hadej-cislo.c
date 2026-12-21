@@ -31,13 +31,12 @@ int main() {
             uhadnuto = 1;
         }
         else if (tip < tajneCislo) {
-            printf("Hledane cislo je vetsi.\n");
+            printf("Hledane cislo je vetsi.\n\n");
         }
         else {
-            printf("Hledane cislo je mensi.\n");
+            printf("Hledane cislo je mensi.\n\n");
         }
 
-        printf("Zbyva pokusu: %d\n\n", 7 - pokusy);
     }
 
     if (uhadnuto == 1) {
