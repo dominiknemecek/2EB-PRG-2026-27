@@ -10,7 +10,7 @@ s kódem, na kterou se v tabulce odkazuje sloupec **Složka**.
 | Podmínky a větvení programu | [03-zaklady-programovani-c](03-zaklady-programovani-c) | Procvičení podmínek: if/else, else if, sudé/liché, logické operátory, ternární operátor, switch, kalkulačka |
 | Cykly | [04-zaklady-programovani-c](04-zaklady-programovani-c) | for, while, do-while, vnořené cykly, obrazce, kalkulačka v cyklu |
 | Cykly a podmínky: hra | [05-zaklady-programovani-c](05-zaklady-programovani-c) | Hádej číslo: zadání, řešení a bonusová verze s rand() |
-| | | |
+| Cyklus for: číselná pyramida | [06-zaklady-programovani-c](06-zaklady-programovani-c) | Číselná pyramida: zadání, řešení a bonusové úkoly |
 | | | |
 | | | |
 | | | |
