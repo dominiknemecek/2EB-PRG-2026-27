@@ -1,101 +1,42 @@
-# Programovací úloha: Hra – Hádej číslo
+# Úloha: Číselná pyramida
 
-Středně pokročilá obtížnost · C – cykly a podmínky
+Procvičení základů cyklu `for` v jazyce C
 
 ## Zadání
 
-Vytvořte konzolovou hru **Hádej číslo**, ve které se hráč snaží uhodnout tajné číslo, které je předem nastavené v programu.
+Vytvořte program, který pomocí cyklu `for` postupně vypíše číselnou pyramidu podle počtu řádků zadaného uživatelem.
 
-Program si na začátku nastaví tajné číslo v rozsahu 1 až 100. Úkolem hráče je toto číslo uhodnout pomocí co nejmenšího počtu pokusů.
+Uživatel zadá počet řádků a program následně vypíše pyramidu, ve které se na každém řádku nachází čísla od 1 až po číslo aktuálního řádku.
 
-Po každém zadaném tipu program vyhodnotí, zda hráč zadal správné číslo, případně mu napoví, jestli je hledané číslo větší, nebo menší.
-
-## Požadavky na program
-
-- Tajné číslo bude uloženo v celočíselné proměnné a bude mít hodnotu **57**.
-- Hráč má maximálně **7 pokusů** na uhodnutí čísla.
-- Po každém pokusu program vypíše:
-  - „Hledané číslo je větší.“, pokud je tip příliš nízký.
-  - „Hledané číslo je menší.“, pokud je tip příliš vysoký.
-  - „Gratuluji, uhodl jsi číslo!“, pokud hráč zadá správný tip.
-- Program bude počítat počet využitých pokusů.
-- Pokud hráč číslo neuhodne ani na sedmý pokus, hra končí prohrou a program prozradí hledané číslo.
-- Pokud hráč zadá číslo mimo rozsah 1–100, program vypíše upozornění. Takový vstup se nezapočítává jako pokus.
-
-## Ukázka běhu programu
+## Ukázka výstupu
 
 ```text
-========================
-       HADEJ CISLO
-========================
+Zadejte pocet radku: 5
 
-Myslim si cislo od 1 do 100.
-Mas celkem 7 pokusu.
-
-Zadej svuj tip: 30
-Hledane cislo je vetsi.
-
-Zadej svuj tip: 80
-Hledane cislo je mensi.
-
-Zadej svuj tip: 60
-Hledane cislo je mensi.
-
-Zadej svuj tip: 57
-Gratuluji, uhodl jsi cislo!
-
-Pocet pouzitych pokusu: 4
+1
+12
+123
+1234
+12345
 ```
+
+## Požadavky
+
+1. Počet řádků zadá uživatel.
+2. Pro řešení použijte cyklus `for`.
+3. Využijte vnořený cyklus `for`.
+4. Každý řádek musí obsahovat čísla od 1 do aktuálního čísla řádku.
+5. Program musí fungovat pro libovolný kladný počet řádků.
 
 ## Bonusové úkoly
 
-- **Bonus 1:** Po každém pokusu vypiš, kolik pokusů hráči ještě zbývá.
-- **Bonus 2:** Umožni hráči zvolit obtížnost: lehká – 10 pokusů, střední – 7 pokusů, těžká – 5 pokusů.
-- **Bonus 3:** Po skončení hry se hráče zeptej, zda chce hrát znovu.
-- **Bonus 4:** Tajné číslo bude náhodně generováno pomocí `rand()`.
+- Upravte program tak, aby pyramida vypisovala čísla pozpátku.
+- Upravte program tak, aby mezi čísly byly mezery.
+- Vypište pyramidu také v opačném pořadí, tedy od největšího řádku po nejmenší.
 
 ## Řešení
 
 | Soubor | Co obsahuje |
 | --- | --- |
-| [hadej-cislo.c](hadej-cislo.c) | Řešení s pevně nastaveným číslem 57 |
-| [hadej-cislo-bonus-rand.c](hadej-cislo-bonus-rand.c) | Bonusová verze s náhodným číslem (`rand()`) |
-
-## Bonus: Generování náhodného čísla pomocí rand()
-
-Místo pevně nastaveného tajného čísla 57 můžeme použít funkci `rand()`, která generuje pseudonáhodná čísla.
-
-### 1. Potřebné knihovny
-
-```c
-#include <stdio.h>
-#include <stdlib.h>
-#include <time.h>
-```
-
-- `stdlib.h` – obsahuje funkci `rand()`.
-- `time.h` – umožňuje získat aktuální čas.
-
-### 2. Inicializace generátoru
-
-Na začátek funkce `main()` přidáme:
-
-```c
-srand(time(NULL));
-```
-
-Tím nastavíme počáteční hodnotu generátoru podle aktuálního času. Díky tomu nebude při každém spuštění programu generována stejná posloupnost čísel.
-
-### 3. Generování čísla v rozsahu 1–100
-
-```c
-int tajneCislo = rand() % 100 + 1;
-```
-
-| Část | Význam |
-| --- | --- |
-| `rand()` | Vygeneruje pseudonáhodné číslo. |
-| `% 100` | Získá zbytek po dělení 100 (0–99). |
-| `+ 1` | Posune rozsah na 1–100. |
-
-**Poznámka pro žáky:** Funkci `srand()` stačí zavolat jednou na začátku programu. Nedávejte ji dovnitř cyklu `while`, protože byste tím narušili správné generování náhodných čísel.
+| [ciselna-pyramida.c](ciselna-pyramida.c) | Základní řešení |
+| [ciselna-pyramida-bonus.c](ciselna-pyramida-bonus.c) | Všechny tři bonusové úkoly |
